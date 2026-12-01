@@ -8,8 +8,6 @@ on:
       - "v*"
     paths:
       - "Dockerfile"
-      - "keycloak-scripts/**"
-      - "keycloak-providers/**"
       - "secrets2env.sh"
       - ".github/workflows/build.yaml"
   pull_request:
@@ -17,8 +15,6 @@ on:
       - main
     paths:
       - "Dockerfile"
-      - "keycloak-scripts/**"
-      - "keycloak-providers/**"
       - "secrets2env.sh"
       - ".github/workflows/build.yaml"
 
